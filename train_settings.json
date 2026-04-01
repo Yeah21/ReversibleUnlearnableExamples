@@ -1,0 +1,19 @@
+{
+  "project_name": "MBRS",
+  "with_diffusion": false,
+  "only_decoder": true,
+  "epoch_number": 100,
+  "batch_size": 32,
+  "train_continue": true,
+  "train_continue_path": "pretrained_model",
+  "train_continue_epoch": 34,
+  "dataset_path": "/home/wbz/data/imagenet",
+  "save_images_number": 4,
+  "H": 128,
+  "W": 128,
+  "message_length": 64,
+  "lr": 1e-3,
+  "noise_layers": [
+    "Combined([JpegMask(75),Jpeg(75),Identity()])"
+  ]
+}
