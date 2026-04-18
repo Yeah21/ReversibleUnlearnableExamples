@@ -28,7 +28,7 @@ parser.add_argument('--data_path', type=str, default='/home/wbz/data/imagenet')
 # Perturbation Options
 parser.add_argument('--universal_stop_error', default=0.01, type=float)
 parser.add_argument('--noise_shape', default=[100, 3, 224, 224], nargs='+', type=int, help='noise shape')
-parser.add_argument('--epsilon', default=16, type=float, help='perturbation epsilon')
+parser.add_argument('--epsilon', default=8, type=float, help='perturbation epsilon')
 parser.add_argument('--step_size', default=0.4, type=float, help='perturb step size')
 parser.add_argument('--save_path', type=str, default='experiment')
 parser.add_argument('--train_step', default=100, type=int, help='victim model training step')
@@ -159,8 +159,8 @@ def generation_perturbation(model, random_noise, data_loader):
 
 def main():
     # Setup ENV
-    # train_dataset, test_dataset, num_classes = dataset.get_dataset(args.data_type, args.data_path, train_augmentation=True)
-    train_dataset, test_dataset, num_classes = dataset.get_dataset(args.data_type+'Perturbation', args.data_path, train_augmentation=True)
+    train_dataset, test_dataset, num_classes = dataset.get_dataset(args.data_type, args.data_path, train_augmentation=True)
+    # train_dataset, test_dataset, num_classes = dataset.get_dataset(args.data_type+'Perturbation', args.data_path, train_augmentation=True)
     logger.info("train_dataset: %s" % train_dataset)
     logger.info("test_dataset: %s" % test_dataset)
     train_loader = DataLoader(dataset=train_dataset, batch_size=128,

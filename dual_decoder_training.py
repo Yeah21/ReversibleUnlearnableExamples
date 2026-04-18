@@ -12,7 +12,7 @@ from dataset import get_dataset
 from utils.logging import setup_logger
 
 parser = argparse.ArgumentParser(description='Dual Decoder Training')
-parser.add_argument('--data_type', type=str, default='Pets', choices=['Pets', 'Car', 'ImageNetMini'])
+parser.add_argument('--data_type', type=str, default='ImageNetMini', choices=['Pets', 'Car', 'ImageNetMini'])
 parser.add_argument('--data_path', type=str, default='/home/wbz/data/pets')
 parser.add_argument('--pretrained_model_path', type=str, default='pretrained_model')
 parser.add_argument('--message_length', type=int, default=64)

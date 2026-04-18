@@ -12,8 +12,8 @@ from utils.logging import setup_logger
 from training import Training
 
 parser = argparse.ArgumentParser(description='Image Protecting')
-parser.add_argument('--data_type', type=str, default='Pets', choices=['Pets', 'Car', 'ImageNetMini'])
-parser.add_argument('--data_path', type=str, default='/home/wbz/data/pets')
+parser.add_argument('--data_type', type=str, default='ImageNetMini', choices=['Pets', 'Car', 'ImageNetMini'])
+parser.add_argument('--data_path', type=str, default='/slurm/datasets/imagenet')
 parser.add_argument('--load_model_path', type=str, default='pretrained_model')
 parser.add_argument('--load_dualdecoder_epoch', type=int, default=6)
 parser.add_argument('--message_length', type=int, default=64)
