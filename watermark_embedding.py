@@ -10,7 +10,7 @@ from utils.logging import setup_logger
 
 parser = argparse.ArgumentParser(description='Watermark embedding')
 parser.add_argument('--data_type', type=str, default='ImageNetMini', choices=['Pets', 'Car', 'ImageNetMini'])
-parser.add_argument('--data_path', type=str, default='/home/wbz/data/imagenet')
+parser.add_argument('--data_path', type=str, default='/slurm/datasets/imagenet')
 parser.add_argument('--pretrained_model_path', type=str, default='pretrained_model')
 parser.add_argument('--message_length', type=int, default=64)
 parser.add_argument('--image_h', type=int, default=256)
