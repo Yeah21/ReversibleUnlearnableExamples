@@ -38,7 +38,9 @@ After downloading, place the file `EncoderDecoder.pth` into `pretrained_model/`
 DualDecoder Training. To address the interference caused by perturbations, we propose a DualDecoder method for robust watermark extraction.
 
 Run
-````python dual_decoder_training.py \
+
+````
+python dual_decoder_training.py \
     --data_type ImageNetMini \
     --data_path your_data_path \
     --pretrained_model_path pretrained_model \
@@ -61,7 +63,10 @@ Trained DualDecoder model for robust watermark extraction
 ## Step 3: Image Protection & Evaluation
 Embed watermark and perturbations into original images to generate protected images, and evaluate poisoning performance on different target models.
 Run
-````python image_protecting.py \
+
+
+````
+python image_protecting.py \
     --data_type ImageNetMini \
     --data_path your_data_path \
     --load_model_path pretrained_model \
